@@ -9,8 +9,12 @@ COPYING, RUNNING, OR OTHERWISE USING THE SOFTWARE, YOU AGREE TO BE BOUND BY
 THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT INSTALL OR USE THE SOFTWARE.
 
 1. DEFINITIONS
-   "Evaluation Period" means the period of 90 days beginning on the date You
-   first install or run the Software, unless extended in writing by Licensor.
+   "Evaluation Period" means the period during which You are authorized to use
+   the Software for evaluation, ending on the earlier of (i) ninety (90) days
+   after the date You first install or run the Software, or (ii) any expiry date
+   Licensor designates in writing or within or alongside the Software (for
+   example, an expiry date shown by the Software). Licensor may extend, shorten,
+   or terminate the Evaluation Period in writing.
    "Documentation" means any user guides or materials Licensor provides with
    the Software.
 
@@ -40,44 +44,58 @@ THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT INSTALL OR USE THE SOFTWARE.
      (g) use the Software beyond the scope of this Agreement or after the
          Evaluation Period.
 
-4. OWNERSHIP
+4. EVALUATION EXPIRY; NO TECHNICAL ENFORCEMENT
+   The Software may display a notice of the Evaluation Period or of its expiry
+   (an "Expiry Notice"). Any Expiry Notice is provided solely as a convenience
+   reminder. The Software is not designed to, and may not, technically disable,
+   lock, degrade, or prevent its own operation at or after the end of the
+   Evaluation Period, and no such technical measure is a condition of this
+   Agreement. The absence of any technical restriction does not grant You any
+   right to continue using the Software. Your continued installation or use of
+   the Software after the end of the Evaluation Period is a breach of this
+   Agreement, regardless of whether the Software continues to operate and
+   regardless of whether any Expiry Notice is displayed. To use the Software
+   beyond the Evaluation Period, You must obtain a separate commercial or
+   production license from Licensor.
+
+5. OWNERSHIP
    The Software is proprietary to Licensor and its licensors and is protected by
    intellectual-property laws. Licensor retains all right, title, and interest
    in and to the Software and all intellectual-property rights therein. No
    rights are granted except as expressly stated in this Agreement.
 
-5. THIRD-PARTY COMPONENTS
+6. THIRD-PARTY COMPONENTS
    The Software includes third-party open-source components licensed under their
    own terms; see THIRD-PARTY-NOTICES.txt in this folder. Those terms govern
    those components, and nothing in this Agreement limits Your rights, or adds
    to Your obligations, under them.
 
-6. CONFIDENTIALITY
+7. CONFIDENTIALITY
    The Software, its features and performance, and any non-public information
    Licensor designates as confidential are Licensor's confidential information.
    You shall protect it with at least reasonable care and shall not disclose it
    to third parties except to Your personnel who need it to evaluate the
    Software and who are bound by confidentiality obligations no less protective.
 
-7. YOUR DATA
+8. YOUR DATA
    You are solely responsible for any data You load into the Software and for
    complying with all laws applicable to that data. Licensor is not responsible
    for any loss of data in the evaluation environment.
 
-8. NO SUPPORT; NO SLA
+9. NO SUPPORT; NO SLA
    Licensor has no obligation to provide maintenance, support, updates, or any
    service level for the Software during the evaluation unless separately agreed
    in writing.
 
-9. DISCLAIMER OF WARRANTIES
-   THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITH ALL FAULTS AND
-   WITHOUT WARRANTY OF ANY KIND. TO THE MAXIMUM EXTENT PERMITTED BY LAW,
-   LICENSOR DISCLAIMS ALL WARRANTIES, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING
-   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-
-   INFRINGEMENT. LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL BE
-   UNINTERRUPTED, ERROR-FREE, OR SECURE.
+10. DISCLAIMER OF WARRANTIES
+    THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITH ALL FAULTS AND
+    WITHOUT WARRANTY OF ANY KIND. TO THE MAXIMUM EXTENT PERMITTED BY LAW,
+    LICENSOR DISCLAIMS ALL WARRANTIES, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING
+    MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-
+    INFRINGEMENT. LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL BE
+    UNINTERRUPTED, ERROR-FREE, OR SECURE.
 
-10. LIMITATION OF LIABILITY
+11. LIMITATION OF LIABILITY
     TO THE MAXIMUM EXTENT PERMITTED BY LAW, LICENSOR WILL NOT BE LIABLE FOR ANY
     INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR EXEMPLARY DAMAGES, OR FOR
     LOST PROFITS, REVENUE, OR DATA, ARISING OUT OF OR RELATED TO THIS AGREEMENT
@@ -86,23 +104,23 @@ THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT INSTALL OR USE THE SOFTWARE.
     THE SOFTWARE IS PROVIDED AT NO CHARGE FOR EVALUATION, THESE LIMITATIONS ARE
     A FUNDAMENTAL BASIS OF THE BARGAIN.
 
-11. TERM AND TERMINATION
+12. TERM AND TERMINATION
     This Agreement begins when You first use the Software and ends at the end of
     the Evaluation Period. Licensor may terminate it at any time. It terminates
     automatically if You breach it. On expiry or termination, You shall stop all
-    use of the Software and delete all copies. Sections 4–6 and 9–13 survive.
+    use of the Software and delete all copies. Sections 4–7 and 10–14 survive.
 
-12. EXPORT COMPLIANCE
+13. EXPORT COMPLIANCE
     You shall comply with all applicable export-control and sanctions laws and
     shall not export, re-export, or use the Software in violation of them.
 
-13. GOVERNING LAW; VENUE
+14. GOVERNING LAW; VENUE
     This Agreement is governed by the laws of the State of Florida, United
     States, without regard to conflict-of-laws rules. The exclusive venue for
     disputes is the state and federal courts located in Seminole County, Florida,
     and You consent to its jurisdiction.
 
-14. ENTIRE AGREEMENT
+15. ENTIRE AGREEMENT
     This Agreement is the entire agreement between the parties regarding the
     evaluation of the Software and supersedes all prior or contemporaneous
     understandings on that subject. Any amendment must be in a writing signed by
