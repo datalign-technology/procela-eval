@@ -71,8 +71,25 @@ docker compose -f docker-compose.eval.yml run --rm eval-seed
 - **Try the AI features** — set `AI_FEATURES_ENABLED=true` and add
   `AI_PROVIDER` + the matching key (e.g. `ANTHROPIC_API_KEY`). Off by default,
   so the stack otherwise makes no external calls.
-- **Pick a different demo industry** — `DEMO_INDUSTRY=healthcare` (and so on;
-  see the list in `.env.example`).
+- **Pick a different demo industry** — set `DEMO_INDUSTRY` before the first
+  boot. Every fixture is built to the **same feature coverage**, so whichever
+  you pick lights up every page. One of: `utilities` (default) · `shipbuilding`
+  · `healthcare` · `manufacturing` · `financial` · `government` · `logistics` ·
+  `insurance` · `telecom` · `education`.
+
+  **Switching industries after the first boot** takes a deliberate step — the
+  seeder skips itself once an organization exists, so just changing
+  `DEMO_INDUSTRY` and restarting will *not* swap the tenant. Two ways to switch:
+  - **In-app (keeps data you added):** sign in as a Super Admin and use
+    **Settings → Data → Load demo data**, pick the industry, and confirm. It
+    wipes only the `demo-*` rows and reseeds the new fixture in place —
+    anything you created yourself is left untouched.
+  - **Clean slate:** set the new `DEMO_INDUSTRY` in `.env`, then wipe and
+    restart (this drops the database, discarding everything):
+    ```bash
+    docker compose -f docker-compose.eval.yml down -v
+    docker compose -f docker-compose.eval.yml up
+    ```
 
 ## 5. Learn the product
 
