@@ -9,6 +9,8 @@ No source checkout, no build step — just Docker.
 >
 > By installing or running it you agree to the Evaluation License Agreement in
 > [`EULA.txt`](./EULA.txt).
+>
+> Security posture and vulnerability reporting: [`SECURITY.md`](./SECURITY.md).
 
 ---
 
